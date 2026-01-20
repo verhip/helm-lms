@@ -1,0 +1,27 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "lms.fullname" . }}
+  labels:
+    {{- include "lms.labels" . | nindent 4 }}
+spec:
+  type: {{ .Values.service.type }}
+  ports:
+    - port: 9000
+      targetPort: http
+      protocol: TCP
+      name: http
+    - port: 9090
+      targetPort: cli
+      protocol: TCP
+      name: cli
+    - port: 9090
+      targetPort: playertcp
+      protocol: TCP
+      name: playertcp
+    - port: 9090
+      targetPort: playerudp
+      protocol: TCP
+      name: playerudp
+  selector:
+    {{- include "lms.selectorLabels" . | nindent 4 }}

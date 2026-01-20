@@ -1,0 +1,7 @@
+apiVersion: v1
+version: 9.0.4
+appVersion: 9.0.4
+name: lms
+engine: gotpl
+description: lms Helm chart for Kubernetes
+home: https://github.com/verhip/helm-lms
