@@ -7,6 +7,13 @@
 TAG?=latest
 VERSION:=$(shell cat VERSION)
 
+help:
+	@echo "targets: version-set release delete-tag"
+	@echo "Usage:"
+	@echo "TAG=x.y.z make version-set"
+	@echo "<<final check in>>"
+	@echo "make release"
+
 version-set:
 	@next="$(TAG)" && \
 	current="$(VERSION)" && \
