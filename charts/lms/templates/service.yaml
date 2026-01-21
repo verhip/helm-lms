@@ -15,11 +15,11 @@ spec:
       targetPort: cli
       protocol: TCP
       name: cli
-    - port: 9090
+    - port: 3483
       targetPort: playertcp
       protocol: TCP
       name: playertcp
-    - port: 9090
+    - port: 3483
       targetPort: playerudp
       protocol: TCP
       name: playerudp
