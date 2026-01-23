@@ -55,6 +55,8 @@ service:
   type: ClusterIP
   # This sets the ports more information can be found here: https://kubernetes.io/docs/concepts/services-networking/service/#field-spec-ports
   port: 9000
+  annotations: {}
+
 
 resources: {}
   # We usually recommend not to specify default resources and to leave this as a conscious
